@@ -32,16 +32,16 @@ Hoje trabalho com **Angular e PrimeNG** no front-end e **Kotlin, Java e Quarkus*
 
 ### 💼 Experiência Profissional
 
-* **Grupo Portfolio (2026 - Atual)** | *Desenvolvedor Full Stack Sênior · Unifor*
+* **Grupo Portfolio (2026 - Atual)** | *Desenvolvedor Full Stack Sênior · Unifor*: 
   Atuação dentro da Unifor (Universidade de Fortaleza), cliente do Grupo Portfolio, no desenvolvimento de sistemas corporativos com front-end em **Angular + PrimeNG** e back-end em **Kotlin/Java com Quarkus** integrado a banco **Oracle**. 
 
-* **Skill5/DefSafe (2024 - 2026)** | *Desenvolvedor Full Stack Pleno*
+* **Skill5/DefSafe (2024 - 2026)** | *Desenvolvedor Full Stack Pleno*: 
   Atuação direta no desenvolvimento de sistemas web transacionais e SaaS. Responsável pela arquitetura de microsserviços no back-end e otimização de interfaces front-end, alcançando melhorias de até 65% em métricas de Core Web Vitals através de carregamento on-demand.
 
-* **Fido (2023 - 2024)** | *Desenvolvedor Front-end Pleno*
+* **Fido (2023 - 2024)** | *Desenvolvedor Front-end Pleno*: 
   Foco na criação de aplicações web com React e aplicativos mobile nativos com React Native voltados para fluxos de crédito de alta conversão. Implementação de arquiteturas de estado complexo com **Redux** para garantir consistência de dados financeiros entre telas distintas.
 
-* **Instituto Dom Barreto (2019 - 2023)** | *Desenvolvedor Web*
+* **Instituto Dom Barreto (2019 - 2023)** | *Desenvolvedor Web*: 
   Modernização de sistemas internos e desenvolvimento de APIs em Python com Django REST Framework para formulários dinâmicos de matrículas online, além da criação de um painel administrativo (CMS) personalizado para gerenciamento de conteúdo institucional.
 
 ---
