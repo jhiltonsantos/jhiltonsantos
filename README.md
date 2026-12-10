@@ -1,6 +1,6 @@
 <div align="center">
   <h3>Desenvolvedor Full Stack Sênior</h3>
-  <p>Angular + PrimeNG no front, Kotlin/Java + Quarkus no back. Transformo regras de negócio complexas em interfaces fluidas e sistemas confiáveis.</p>
+  <p>Transformo regras de negócio complexas em interfaces fluidas e sistemas confiáveis.</p>
 </div>
 
 <p align="center">
